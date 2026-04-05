@@ -1,0 +1,51 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "LeafFlow",
+  "logo": {
+    "light": "/logo/light.png",
+    "dark": "/logo/dark.png"
+  },
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#059669",
+    "light": "#34D399",
+    "dark": "#064E3B",
+    "anchors": {
+      "from": "#059669",
+      "to": "#10B981"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Support",
+      "url": "mailto:support@akibaflow.com.ng"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Getting Started",
+      "pages": [
+        "introduction",
+        "quickstart"
+      ]
+    },
+    {
+      "group": "API Reference",
+      "pages": [
+        "api-reference/authentication",
+        "api-reference/invoices",
+        "api-reference/webhooks"
+      ]
+    },
+    {
+      "group": "Resources",
+      "pages": [
+        "resources/error-codes"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "whatsapp": "https://wa.me/your-number",
+    "twitter": "https://twitter.com/akibaflow"
+  }
+}
