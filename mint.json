@@ -44,8 +44,8 @@
       ]
     }
   ],
-  "footerSocials": {
-    "whatsapp": "https://wa.me/your-number",
-    "twitter": "https://twitter.com/akibaflow"
-  }
+  "footerSocials": 
+    {
+    "twitter": "https://twitter.com/akibaflow"}
+  
 }
